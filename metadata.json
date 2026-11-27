@@ -1,0 +1,8 @@
+{
+  "name": "VERTEX — Medical Education Academy",
+  "description": "International online academy providing expert-led medical education, specialized clinical programs, and professional development for healthcare practitioners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
